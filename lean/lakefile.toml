@@ -1,0 +1,20 @@
+name = "Conserver"
+version = "1.0.0"
+keywords = ["math", "machine-learning", "conservation-laws"]
+defaultTargets = ["Conserver", "export_vectors"]
+
+[leanOptions]
+pp.unicode.fun = true # pretty-prints `fun a ↦ b`
+warningAsError = true
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.37.0"
+
+[[lean_lib]]
+name = "Conserver"
+
+[[lean_exe]]
+name = "export_vectors"
+root = "Conserver.ExportVectors"
