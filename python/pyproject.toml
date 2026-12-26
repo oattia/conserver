@@ -1,0 +1,49 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "conserver"
+version = "1.0.0"
+description = "Gauge-covariant neural architecture, multimodal metric-measure sections, and two-clock variational optimization aligned with the Conserver Lean 4 formalization."
+readme = "README.md"
+requires-python = ">=3.12"
+license = "Apache-2.0"
+authors = [
+    { name = "Omar Attia", email = "oy.attia@gmail.com" },
+]
+maintainers = [
+    { name = "Omar Attia", email = "oy.attia@gmail.com" },
+]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Science/Research",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+    "torch>=2.4",
+]
+
+[project.optional-dependencies]
+gpu = [
+    "triton>=3.0; sys_platform == 'linux'",
+]
+demos = [
+    "datasets>=2.18",
+    "huggingface-hub>=0.22",
+    "numpy>=1.26",
+    "pillow>=10.0",
+    "pyarrow>=15.0",
+    "soundfile>=0.12",
+    "transformers>=4.40",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["conserver*", "mini_conserver*"]
+exclude = ["demos*"]

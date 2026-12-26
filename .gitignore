@@ -1,0 +1,27 @@
+# OS and editor metadata
+.DS_Store
+._*
+.idea/
+.vscode/
+
+# Python bytecode, caches, virtualenvs, packaging, and demo outputs
+__pycache__/
+*.py[cod]
+*$py.class
+.ruff_cache/
+.mypy_cache/
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+.venv/
+.venv*/
+venv/
+results/
+python/results/
+*.out.json
+*pareto*.json
+
+# Lean 4 / Lake build artifacts
+lean/.lake/
+lean/build/
